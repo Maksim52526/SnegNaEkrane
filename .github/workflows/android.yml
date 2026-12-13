@@ -1,4 +1,3 @@
-
 name: Build Android APK
 
 on: [workflow_dispatch]
@@ -41,4 +40,3 @@ jobs:
         with:
           name: SnegNaEkrane-APK
           path: SnegNaEkrane/app/build/outputs/apk/debug/app-debug.apk
-          
